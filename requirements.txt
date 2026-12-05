@@ -3,3 +3,7 @@ pandas
 scikit-learn
 matplotlib
 jupyter
+imbalanced-learn
+shap
+pyswarms
+matplotlib
