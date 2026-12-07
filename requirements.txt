@@ -1,9 +1,10 @@
 numpy
 pandas
-scikit-learn
+scikit-learn>=1.4
 matplotlib
 jupyter
 imbalanced-learn
 shap
 pyswarms
 matplotlib
+category-encoders
