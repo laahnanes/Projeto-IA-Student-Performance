@@ -3,3 +3,8 @@ pandas
 scikit-learn
 matplotlib
 jupyter
+pyswarms
+shap
+category_encoders
+deap
+imbalanced-learn
