@@ -4,4 +4,7 @@ scikit-learn>=1.4
 matplotlib
 jupyter
 imbalanced-learn
+shap
+pyswarms
+matplotlib
 category-encoders
