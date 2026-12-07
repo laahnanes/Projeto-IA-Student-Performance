@@ -1,5 +1,7 @@
 numpy
 pandas
-scikit-learn
+scikit-learn>=1.4
 matplotlib
 jupyter
+imbalanced-learn
+category-encoders
